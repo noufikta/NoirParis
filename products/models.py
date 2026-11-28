@@ -1,8 +1,6 @@
 from django.db import models
-
-# Create your models here.
-from django.db import models
 from django.utils.text import slugify
+from cloudinary.models import CloudinaryField
 
 
 class Category(models.Model):
@@ -17,10 +15,10 @@ class Category(models.Model):
 
     description = models.TextField(blank=True)
 
-    image = models.ImageField(
-        upload_to="categories/",
-        blank=True,
-        null=True
+    image = CloudinaryField(
+    "image",
+    blank=True,
+    null=True
     )
 
     is_active = models.BooleanField(default=True)
@@ -130,9 +128,7 @@ class ProductImage(models.Model):
         related_name="images"
     )
 
-    image = models.ImageField(
-        upload_to="products/"
-    )
+    image = CloudinaryField("image")
 
     alt_text = models.CharField(
         max_length=200,
