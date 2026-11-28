@@ -4,7 +4,7 @@ import { useSearchParams } from "react-router-dom";
 import api from "../api/axios";
 import ProductCard from "../components/ProductCard";
 
-import type { Product, PaginatedResponse } from "../types";
+import type { Product } from "../types";
 
 export default function Shop() {
 
