@@ -18,3 +18,32 @@ dist/
 
 # Editor
 .vscode/
+
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Django database
+*.sqlite3
+*.db
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# Editor
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
